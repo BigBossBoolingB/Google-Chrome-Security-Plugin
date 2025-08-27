@@ -1,0 +1,5 @@
+{
+  "name": "Guardian: The Silent Protector",
+  "description": "A web application simulating a privacy and security plugin that protects your digital sovereignty while enabling passive charitable giving. This app demonstrates the UI and core concepts of the Guardian plugin.",
+  "requestFramePermissions": []
+}
